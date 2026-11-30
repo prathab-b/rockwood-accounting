@@ -6,10 +6,12 @@ import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import Careers from "./pages/Careers";
+import ScrollToTop from "./components/ScrollToTop";
 
 export default function App() {
   return (
     <div className="site-shell">
+      <ScrollToTop />
       <Navbar />
       <main>
         <Routes>

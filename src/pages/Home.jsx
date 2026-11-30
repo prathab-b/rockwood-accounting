@@ -115,7 +115,6 @@ export default function Home() {
   ];
 
   const [activeSlide, setActiveSlide] = useState(0);
-  const [isBookingOpen, setIsBookingOpen] = useState(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -136,30 +135,6 @@ export default function Home() {
 
     return order;
   });
-
-  useEffect(() => {
-    if (!isBookingOpen) return;
-
-    const handleKeyDown = (event) => {
-      if (event.key === "Escape") {
-        setIsBookingOpen(false);
-      }
-    };
-
-    const previousBodyOverflow = document.body.style.overflow;
-    const previousHtmlOverflow = document.documentElement.style.overflow;
-
-    document.body.style.overflow = "hidden";
-    document.documentElement.style.overflow = "hidden";
-
-    window.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      document.body.style.overflow = previousBodyOverflow;
-      document.documentElement.style.overflow = previousHtmlOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
-    };
-  }, [isBookingOpen]);
 
   const [activeReview, setActiveReview] = useState(0);
 
@@ -242,7 +217,7 @@ export default function Home() {
               <button
                 type="button"
                 className="button button-orange"
-                onClick={() => setIsBookingOpen(true)}
+                onClick={() => window.dispatchEvent(new Event("open-booking-modal"))}
               >
                 Book a Meeting
               </button>
@@ -371,62 +346,12 @@ export default function Home() {
           <button
             type="button"
             className="button button-light"
-            onClick={() => setIsBookingOpen(true)}
+            onClick={() => window.dispatchEvent(new Event("open-booking-modal"))}
           >
             Book a Meeting
           </button>
         </div>
       </section>
-
-      {isBookingOpen && (
-        <div
-          className="booking-modal-backdrop"
-          onClick={() => setIsBookingOpen(false)}
-        >
-          <div
-            className="booking-modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="booking-modal-title"
-            onClick={(event) => event.stopPropagation()}
-          >
-            <div className="booking-modal-header">
-              <div>
-                <h2 id="booking-modal-title">Book a Meeting</h2>
-                <p>Rockwood Accounting & Tax Services</p>
-              </div>
-
-              <button
-                type="button"
-                className="booking-modal-close"
-                onClick={() => setIsBookingOpen(false)}
-                aria-label="Close booking window"
-              >
-                &times;
-              </button>
-            </div>
-
-            <iframe
-              src="https://bookings.cloud.microsoft/book/RockwoodAccountingTaxServices1@bhattiaccounting.com/?ismsaljsauthenabled"
-              title="Rockwood Accounting online booking"
-              width="100%"
-              scrolling="yes"
-              style={{ border: 0 }}
-            />
-
-            <div className="booking-modal-footer">
-              Having trouble viewing the calendar?{" "}
-              <a
-                href="https://bookings.cloud.microsoft/book/RockwoodAccountingTaxServices1@bhattiaccounting.com/?ismsaljsauthenabled"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Schedule online
-              </a>
-            </div>
-          </div>
-        </div>
-      )}
     </>
   );
 }

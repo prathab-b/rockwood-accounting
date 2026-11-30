@@ -8,6 +8,7 @@ export default function Footer() {
           <div className="footer-brand">Rockwood Accounting & Tax Services</div>
         </div>
         <div className="footer-links">
+          <Link to="/">Home</Link>
           <Link to="/about">About</Link>
           <Link to="/services">Services</Link>
           <Link to="/contact">Contact</Link>
