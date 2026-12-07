@@ -330,6 +330,9 @@ export default function Home() {
             <ServiceCard title="Bookkeeping Support">
               Reliable recordkeeping support so you can spend more time running your business.
             </ServiceCard>
+            <ServiceCard title="Payroll Services">
+              Reliable payroll processing and support, with flexible weekly, biweekly, semi-monthly, and monthly schedules.
+            </ServiceCard>
           </div>
         </div>
       </section>
