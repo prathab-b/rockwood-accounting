@@ -2505,3 +2505,99 @@ h3 {
   border-radius: 10px;
   box-shadow: 0 3px 12px rgba(0, 0, 0, .12);
 }
+
+
+/* ========================================
+   SITE-WIDE ANNOUNCEMENT BANNER
+======================================== */
+
+.announcement-banner {
+  position: relative;
+  z-index: 1001;
+  width: 100%;
+  background: var(--orange);
+  color: var(--dark);
+  border-bottom: 1px solid rgba(28, 27, 32, .2);
+}
+
+.announcement-banner-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 8px 48px 8px 0;
+}
+
+.announcement-banner p {
+  margin: 0;
+  color: var(--dark);
+  font-size: .88rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.announcement-label {
+  margin-right: 9px;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.announcement-dismiss {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: var(--dark);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  transition: color .2s ease, opacity .2s ease;
+}
+
+.announcement-dismiss:hover {
+  color: var(--white);
+  opacity: .8;
+}
+
+.announcement-dismiss:focus-visible {
+  outline: 2px solid var(--dark);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* Mobile announcement */
+@media (max-width: 760px) {
+  .announcement-banner-inner {
+    min-height: 64px;
+    padding: 10px 42px 10px 0;
+  }
+
+  .announcement-banner p {
+    font-size: .78rem;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  .announcement-label {
+    display: block;
+    margin: 0 0 2px;
+    font-size: .68rem;
+  }
+
+  .announcement-dismiss {
+    width: 30px;
+    height: 30px;
+    font-size: 23px;
+  }
+}
