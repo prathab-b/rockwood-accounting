@@ -1,7 +1,7 @@
-
 import { useEffect, useState } from "react";
 import { NavLink, Link } from "react-router-dom";
 import logo from "../assets/Logo.png";
+import AnnouncementBanner from "./AnnouncementBanner";
 
 const links = [
   { to: "/", label: "Home", end: true },
@@ -68,6 +68,7 @@ export default function Navbar() {
   return (
     <>
       <header className={`site-header ${isScrolled ? "is-scrolled" : ""}`}>
+        <AnnouncementBanner />
         <nav className="navbar container" aria-label="Main navigation">
           <Link className="brand" to="/" onClick={closeMenu}>
             <img className="brand-logo" src={logo} alt="Rockwood logo" />
