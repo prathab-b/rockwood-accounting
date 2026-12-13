@@ -112,7 +112,7 @@ export default function Navbar() {
               href="tel:+15198564952"
               onClick={closeMenu}
             >
-              <span>(519) 856-4952</span>
+              <span>+1 (519) 856-4952</span>
             </a>
 
             <a

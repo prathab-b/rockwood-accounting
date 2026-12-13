@@ -1,4 +1,3 @@
-
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import basicSsl from "@vitejs/plugin-basic-ssl";
@@ -10,25 +9,25 @@ const pages = [
     path: "about",
     title: "About | Rockwood Accounting & Tax Services",
     description:
-      "Learn about Rockwood Accounting & Tax Services and our approach to accounting, taxation, and business support."
+      "Meet Mandeep S. Bhatti, CPA, CA, and learn about the experience and personal approach behind Rockwood Accounting & Tax Services."
   },
   {
     path: "services",
-    title: "Accounting & Tax Services | Rockwood Accounting",
+    title: "Accounting & Tax Services | Rockwood Accounting & Tax Services",
     description:
-      "Explore accounting, business advisory, estate and trust, taxation, and bookkeeping services from Rockwood Accounting."
+      "Explore accounting, business advisory, estate and trust, tax preparation, bookkeeping, and payroll services from Rockwood Accounting."
   },
   {
     path: "contact",
     title: "Contact | Rockwood Accounting & Tax Services",
     description:
-      "Contact Rockwood Accounting & Tax Services to discuss your accounting and tax needs or arrange a meeting."
+      "Contact Rockwood Accounting & Tax Services in Rockwood, Ontario to discuss accounting, tax, bookkeeping or payroll support."
   },
   {
     path: "careers",
     title: "Careers | Rockwood Accounting & Tax Services",
     description:
-      "Explore career opportunities at Rockwood Accounting & Tax Services."
+      "Learn about career opportunities at Rockwood Accounting & Tax Services, including seasonal, part-time receptionist positions."
   }
 ];
 

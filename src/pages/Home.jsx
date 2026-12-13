@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 import ServiceCard from "../components/ServiceCard";
 import { useEffect, useState } from "react";
-import landingBannerBackground from "../assets/landing-banner-background.jpeg";
-import landingBannerClarity from "../assets/landing-banner-clarity.jpeg";
+import landingBannerBackground from "../assets/landing-banner-background.webp";
+import landingBannerClarity from "../assets/landing-banner-clarity.webp";
 import landingBannerHeights from "../assets/landing-banner-heights.jpeg";
 import cpaLogo from "../assets/CPA-Logo.png";
 
