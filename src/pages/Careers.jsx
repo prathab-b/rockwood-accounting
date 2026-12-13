@@ -63,8 +63,8 @@ export default function Careers() {
               <p>
                 Please email your resume and a brief introduction to:
               </p>
-              <a href="mailto:mandeepbhatti@bhattiaccounting.com?subject=Office%20Administrator%20%2F%20Bookkeeper%20Application">
-                mandeepbhatti@bhattiaccounting.com
+              <a href="mailto:info@bhattiaccounting.com?subject=Office%20Administrator%20%2F%20Bookkeeper%20Application">
+                info@bhattiaccounting.com
               </a>
             </div>
           </article>
